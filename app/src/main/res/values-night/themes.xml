@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Authnix" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/authnix_teal</item>
+        <item name="colorOnPrimary">@color/authnix_on_primary</item>
+        <item name="colorPrimaryContainer">@color/authnix_surface_variant</item>
+        <item name="colorSecondary">@color/authnix_teal_bright</item>
+        <item name="android:windowBackground">@color/authnix_bg</item>
+        <item name="android:colorBackground">@color/authnix_bg</item>
+        <item name="colorSurface">@color/authnix_surface</item>
+        <item name="colorOnSurface">@color/authnix_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/authnix_text_secondary</item>
+        <item name="colorOutline">@color/authnix_outline</item>
+        <item name="android:statusBarColor">@color/authnix_bg</item>
+        <item name="android:navigationBarColor">@color/authnix_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

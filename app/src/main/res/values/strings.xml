@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Authnix</string>
+    <string name="tagline">Offline-first encrypted 2FA</string>
+
+    <!-- Main Screen -->
+    <string name="search_hint">Search accounts or issuers…</string>
+    <string name="chip_all">All</string>
+    <string name="chip_pinned">Pinned</string>
+    <string name="empty_title">No accounts yet</string>
+    <string name="empty_subtitle">Tap + to scan a QR code or enter a setup key manually.</string>
+    <string name="backup_reminder_text">Your vault has unsaved changes. Create an encrypted backup.</string>
+    <string name="backup_reminder_action">Back up</string>
+    <string name="copied_to_clipboard">Copied %1$s</string>
+    <string name="hidden_code">••• •••</string>
+
+    <!-- Actions / Menus -->
+    <string name="action_scan_qr">Scan QR Code</string>
+    <string name="action_enter_manually">Enter Manually</string>
+    <string name="action_import_gallery">Import QR from Gallery</string>
+    <string name="action_import_file">Import Backup / Aegis JSON</string>
+    <string name="action_security_checkup">Security Checkup</string>
+    <string name="action_groups">Manage Groups</string>
+    <string name="action_recycle_bin">Recycle Bin</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_lock_now">Lock Vault</string>
+
+    <string name="account_copy">Copy Code</string>
+    <string name="account_edit">Edit Account</string>
+    <string name="account_pin">Pin / Unpin</string>
+    <string name="account_export_qr">Export QR Code</string>
+    <string name="account_delete">Move to Recycle Bin</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title">Authnix is Locked</string>
+    <string name="lock_subtitle">Authenticate to view your 2FA codes</string>
+    <string name="lock_use_biometric">Use Biometrics</string>
+    <string name="lock_invalid_pin">Incorrect PIN. Try again.</string>
+
+    <!-- Forms -->
+    <string name="form_title_add">Add Account</string>
+    <string name="form_title_edit">Edit Account</string>
+    <string name="form_save">Save Account</string>
+
+    <!-- QR Export -->
+    <string name="qr_export_title">Export Account QR</string>
+    <string name="qr_export_warning">Keep this QR code private. Anyone who scans it can generate your 2FA codes.</string>
+
+    <!-- Recycle Bin -->
+    <string name="recycle_bin_title">Recycle Bin</string>
+    <string name="recycle_bin_subtitle">Items are permanently removed after 30 days.</string>
+    <string name="recycle_bin_empty">Recycle Bin is empty</string>
+    <string name="recycle_bin_empty_all">Empty Bin</string>
+
+    <!-- Groups -->
+    <string name="groups_title">Manage Groups</string>
+
+    <!-- Security Checkup -->
+    <string name="checkup_title">Security Checkup</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+</resources>
